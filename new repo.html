@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio - 100 Lines of HTML</title>
+</head>
+<body>
+    <header>
+        <h1>Alex Morgan</h1>
+        <p>Web Developer &amp; Designer</p>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I am a passionate web developer building clean, accessible websites.</p>
+            <figure>
+                <img src="profile.jpg" alt="Portrait of Alex Morgan" width="150" height="150">
+                <figcaption>Alex Morgan working at a desk.</figcaption>
+            </figure>
+        </section>
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript</li>
+                <li><strong>Backend:</strong> Node.js, Python, SQL</li>
+                <li><strong>Tools:</strong> Git, VS Code, Docker</li>
+            </ul>
+        </section>
+        <section id="projects">
+            <h2>Recent Projects</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Project Name</th>
+                        <th>Category</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Weather Dashboard</td>
+                        <td>Web App</td>
+                        <td>2025</td>
+                    </tr>
+                    <tr>
+                        <td>Task Manager</td>
+                        <td>Productivity</td>
+                        <td>2026</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="/submit" method="post">
+                <div>
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <br>
+                <div>
+                    <label for="topic">Inquiry Type:</label><br>
+                    <select id="topic" name="topic">
+                        <option value="hire">Job Opportunity</option>
+                        <option value="freelance">Freelance Project</option>
+                        <option value="other">General Question</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                </div>
+                <br>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Alex Morgan. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+
